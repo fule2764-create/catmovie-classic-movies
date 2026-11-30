@@ -6,16 +6,7 @@ export default class ClassicMovies implements Handle {
       name: "免费经典电影",
       api: "https://archive.org",
       nsfw: false,
-      type: 1,
-      extra: {
-        js: {
-          category: "getCategory",
-          home: "getHome",
-          search: "getSearch",
-          detail: "getDetail",
-          parseIframe: "parseIframe"
-        }
-      }
+      type: 1
     };
   }
 
@@ -26,15 +17,15 @@ export default class ClassicMovies implements Handle {
   }
 
   async getHome() {
-    return [] as IMovie[];
+    return <IMovie[]>[];
   }
 
   async getDetail() {
-    return {} as IMovie;
+    return <IMovie>{};
   }
 
   async getSearch() {
-    return [] as IMovie[];
+    return <IMovie[]>[];
   }
 
   async parseIframe() {
