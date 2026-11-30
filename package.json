@@ -5,10 +5,11 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "build": "bunx kitty-parse -o result.json"
+    "build": "kitty-parse -o result.json"
   },
-  "devDependencies": {
-    "@types/kitty": "https://gitpkg.vercel.app/waifu-project/movie/JS/types?dev",
-    "kitty": "https://gitpkg.vercel.app/waifu-project/movie/JS/cli?dev"
+  "dependencies": {
+    "@types/kitty": "file:./vendor/movie/JS/types",
+    "kitty": "file:./vendor/movie/JS/cli",
+    "typescript": "^5.9.2"
   }
 }
