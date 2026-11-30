@@ -6,7 +6,16 @@ export default class ClassicMovies implements Handle {
       name: "免费经典电影",
       api: "https://archive.org",
       nsfw: false,
-      type: 1
+      type: 1,
+      extra: {
+        js: {
+          category: "getCategory",
+          home: "getHome",
+          search: "getSearch",
+          detail: "getDetail",
+          parseIframe: "parseIframe"
+        }
+      }
     };
   }
 
