@@ -1,0 +1,38 @@
+
+name: Build CatMovie Source
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Bun
+        uses: oven-sh/setup-bun@v2
+
+      - name: Clone CatMovie source tools
+        run: |
+          git clone --depth 1 --branch dev https://github.com/waifu-project/movie.git vendor/movie
+
+      - name: Install dependencies
+        run: bun install
+
+      - name: Build source configuration
+        run: bun run build
+
+      - name: Upload result
+        uses: actions/upload-artifact@v4
+        with:
+          name: catmovie-result
+          path: result.json
