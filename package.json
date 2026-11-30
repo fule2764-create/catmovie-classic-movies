@@ -1,0 +1,14 @@
+
+{
+  "name": "catmovie-classic-movies",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "bunx kitty-parse -o result.json"
+  },
+  "devDependencies": {
+    "@types/kitty": "https://gitpkg.vercel.app/waifu-project/movie/JS/types?dev",
+    "kitty": "https://gitpkg.vercel.app/waifu-project/movie/JS/cli?dev"
+  }
+}
