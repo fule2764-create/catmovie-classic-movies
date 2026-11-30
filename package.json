@@ -5,7 +5,7 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "build": "kitty-parse -o result.json"
+"build": "kitty-parse -d . -o result.json"
   },
   "dependencies": {
     "@types/kitty": "file:./vendor/movie/JS/types",
